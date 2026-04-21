@@ -1,0 +1,11 @@
+### LUCA BIANCHI
+Senior Full Stack Developer  
+Email: l.bianchi.dev@email.it  
+Tel: +39 347 9876543
+
+### PROFILO PROFESSIONALE
+Sviluppatore software con 8 anni di esperienza nella progettazione di architetture scalabili. Esperto in JavaScript (React/Node.js) e Python. Appassionato di metodologie Agile e Clean Code, con una solida esperienza nel coordinamento di team tecnici e nello sviluppo di API RESTful.
+
+### ESPERIENZA PROFESSIONALE
+- Lead Software Engineer presso CloudSystems (2019 - Presente): Guida tecnica di un team di 6 sviluppatori, migrazione dell'infrastruttura verso microservizi su AWS e ottimizzazione delle performance del database.
+- Backend Developer presso WebFactory (2016 - 2019): Sviluppo e manutenzione di piattaforme e-commerce ad alto traffico utilizzando PHP e database relazionali.

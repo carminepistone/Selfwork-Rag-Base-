@@ -1,0 +1,11 @@
+### MARCO ROSSI
+Analista SOC / Cybersecurity Specialist  
+Email: marco.rossi.cyber@email.it  
+Tel: +39 333 1234567
+
+### PROFILO PROFESSIONALE
+Esperto in sicurezza informatica con oltre 5 anni di esperienza nella protezione di infrastrutture critiche. Specializzato in Threat Intelligence, Vulnerability Assessment e Incident Response. Certificato CISSP e CEH, con una forte propensione al problem solving e alla gestione delle emergenze informatiche.
+
+### ESPERIENZA PROFESSIONALE
+- Senior Security Analyst presso TechGuard Solutions (2020 - Presente): Responsabile del monitoraggio degli eventi di sicurezza tramite SIEM, gestione dei processi di patching e conduzione di Penetration Test periodici.
+- Junior Security Engineer presso NetSafe S.r.l. (2018 - 2020): Supporto nella configurazione di firewall e sistemi IDS/IPS, analisi dei log e supporto alla compliance GDPR.
